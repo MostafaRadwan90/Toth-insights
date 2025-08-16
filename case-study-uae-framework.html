@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study: UAE Market Entry Framework | Thoth Insights</title>
+
+    <!-- Bootstrap 5.3.3 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Google Fonts: Poppins (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-color: #F8F6F2;
+            --primary-color: #4A6357;
+            --secondary-color: #6a8b79;
+            --text-dark: #212529;
+            --text-muted: #6c757d;
+            --font-heading: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+        }
+
+        h1, h2, h3, h4, h5, h6, .navbar-brand {
+            font-family: var(--font-heading);
+            font-weight: 600;
+        }
+
+        .navbar {
+            transition: background-color 0.3s ease;
+        }
+        
+        .navbar.scrolled, .navbar {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        section {
+            padding: 40px 0;
+        }
+
+        .page-header {
+            padding: 120px 0 60px 0;
+            background-color: #fff;
+        }
+        
+        .page-header h1 {
+            font-weight: 700;
+        }
+
+        .sidebar-nav {
+            position: sticky;
+            top: 100px; /* Adjust based on navbar height */
+        }
+        
+        .sidebar-nav .nav-link {
+            color: var(--text-muted);
+            padding: 0.5rem 1rem;
+            border-left: 3px solid transparent;
+        }
+
+        .sidebar-nav .nav-link:hover, .sidebar-nav .nav-link.active {
+            color: var(--primary-color);
+            border-left-color: var(--primary-color);
+            background-color: #eef1ee;
+        }
+
+        .content-section {
+            padding-top: 60px;
+            margin-top: -60px;
+        }
+
+        .card {
+            background-color: #fff;
+            border: 1px solid #e9e5e0;
+            border-radius: 0.75rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 1.5rem;
+        }
+
+        .card-header {
+            background-color: transparent;
+            border-bottom: 1px solid #e9e5e0;
+        }
+
+        .stat-card {
+            background-color: #fff;
+            border: 1px solid #e9e5e0;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            text-align: center;
+            height: 100%;
+        }
+
+        .stat-card .icon {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .custom-table {
+            border: 1px solid #e9e5e0;
+            border-radius: 0.75rem;
+            overflow: hidden;
+        }
+
+        .custom-table thead {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .accordion-button {
+            background-color: #eef1ee;
+            color: var(--text-dark);
+        }
+        
+        .accordion-button:not(.collapsed) {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .footer {
+            background-color: #212529;
+            color: #adb5bd;
+            padding: 40px 0;
+        }
+        
+        .footer a {
+            color: #adb5bd;
+        }
+        
+        .footer a:hover {
+            color: white;
+        }
+
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#sidebar" data-bs-offset="120">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand fs-4" href="index.html">Thoth Insights</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#process">Process</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html#casestudies">Case Studies</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="index.html#founder">Founder</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto text-center">
+                    <h1 class="display-5 mb-3">Business Development Framework for UAE Market Entry</h1>
+                    <p class="lead text-muted">A strategic case study for a hardware innovation firm exploring expansion into the United Arab Emirates.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container py-5">
+        <div class="row">
+            <!-- Sidebar Navigation -->
+            <div class="col-lg-3">
+                <nav id="sidebar" class="sidebar-nav">
+                    <div class="nav flex-column">
+                        <a class="nav-link" href="#introduction">Introduction</a>
+                        <a class="nav-link" href="#strategy">1. Strategic Foundation</a>
+                        <a class="nav-link" href="#market">2. Market Analysis</a>
+                        <a class="nav-link" href="#segments">3. Customer Segments</a>
+                        <a class="nav-link" href="#gtm">4. GTM Strategy</a>
+                        <a class="nav-link" href="#sales">5. Sales & Relationships</a>
+                        <a class="nav-link" href="#monitoring">6. Monitoring & Growth</a>
+                        <a class="nav-link" href="#references">References</a>
+                    </div>
+                </nav>
+            </div>
+
+            <!-- Framework Content -->
+            <div class="col-lg-9">
+
+                <!-- Introduction Section -->
+                <section id="introduction" class="content-section">
+                    <h2 class="mb-4">Introduction: A Roadmap for UAE Market Success</h2>
+                    <div class="card">
+                        <div class="card-body">
+                            <p class="lead text-muted">This business development framework outlines a clear, actionable roadmap to support a leading hardware innovation firm in entering and expanding within the United Arab Emirates (UAE) market.</p>
+                            <p>It is based on preliminary research into the UAE's unique innovation ecosystem, national strategic priorities, and key execution gaps in the hardware product development sector.</p>
+                            <p class="mb-0">Acknowledging that the company is new to the region, the framework adopts a phased, data-driven approach that strategically aligns the company's core strengths with the validated needs of the UAE market. It also serves as a tangible demonstration of the company's potential to deliver long-term, on-the-ground value.</p>
+                        </div>
+                    </div>
+                    <div class="card text-white" style="background-color: var(--primary-color);">
+                        <div class="card-body text-center p-5">
+                            <i class="bi bi-lightbulb-fill display-4 mb-3"></i>
+                            <h3 class="mb-3">CORE THESIS: THE EXECUTION BRIDGE</h3>
+                            <p class="lead mb-3">The key insight is the identification of a significant "Input-Output Gap": while the UAE boasts world-class funding, infrastructure, and strategic ambition, it faces challenges in translating this potential into commercialized, deep-tech, innovative products.</p>
+                            <hr class="opacity-50">
+                            <p class="mb-0">This proposal positions the organization as the critical "Execution Bridge" and innovation enabler that can close this gap, activating opportunity across government, RDI, and entrepreneurial ecosystems.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Strategic Foundation Section -->
+                <section id="strategy" class="content-section">
+                    <h2 class="mb-4">1. Strategic Foundation</h2>
+                    <div class="card mb-4">
+                        <div class="card-header"><h4 class="mb-0"><i class="bi bi-compass me-2"></i>1.1 Business Development Strategy</h4></div>
+                        <div class="card-body">
+                            <p>To establish a clear, phased approach for market entry and growth, focusing on the UAE's high-potential R&D and innovation sectors for hardware and deep-tech product development.</p>
+                        </div>
+                    </div>
+                    <div class="card mb-4">
+                        <div class="card-header"><h4 class="mb-0"><i class="bi bi-stars me-2"></i>1.2 Futures Thinking: Aligning with National Ambition</h4></div>
+                        <div class="card-body">
+                            <p>To ensure long-term relevance and impact, the strategy must remain dynamically aligned with the UAE's forward-looking national vision and its key strategic initiatives driving the innovation ecosystem.</p>
+                        </div>
+                    </div>
+                    <div class="card mb-4">
+                        <div class="card-header"><h4 class="mb-0"><i class="bi bi-target me-2"></i>1.3 Strategic Intents: Defining Success in Year One</h4></div>
+                        <div class="card-body">
+                            <div class="row g-4">
+                                <div class="col-md-6"><div class="stat-card"><div class="icon"><i class="bi bi-check2-circle"></i></div><h5>PoC Validation</h5><p class="text-muted small">Secure 2–3 high-visibility, paid PoC engagements with leading innovation stakeholders (e.g., DFF, Hub71, TII).</p></div></div>
+                                <div class="col-md-6"><div class="stat-card"><div class="icon"><i class="bi bi-people-fill"></i></div><h5>Strategic Partnerships</h5><p class="text-muted small">Establish formal collaboration with key ecosystem enablers (e.g., accelerators, government platforms, research hubs).</p></div></div>
+                                <div class="col-md-6"><div class="stat-card"><div class="icon"><i class="bi bi-megaphone-fill"></i></div><h5>Market Visibility</h5><p class="text-muted small">Achieve presence at major industry events (e.g., GITEX, Arab Health) to build network and generate leads.</p></div></div>
+                                <div class="col-md-6"><div class="stat-card"><div class="icon"><i class="bi bi-diagram-3-fill"></i></div><h5>Ecosystem Integration</h5><p class="text-muted small">Develop working relationships with research institutions like Khalifa University, MBZUAI, and ADAM Center.</p></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Market Intelligence & Analysis Section -->
+                <section id="market" class="content-section">
+                     <h2 class="mb-4">2. Market Intelligence & Analysis</h2>
+                     <p class="lead text-muted">A deep dive into the UAE's Hardware Product Innovation Ecosystem, covering the strategic, economic, and R&D landscapes that define market opportunities.</p>
+                     
+                     <!-- Accordion for Market Analysis -->
+                    <div class="accordion" id="marketAnalysisAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2-1">2.1 Innovation Landscape: Vision & Directives</button></h2>
+                            <div id="collapse2-1" class="accordion-collapse collapse show" data-bs-parent="#marketAnalysisAccordion"><div class="accordion-body">
+                                <p>The UAE has a robust national strategy to foster innovation, driven by ambitious agendas like the <strong>UAE National Innovation Strategy</strong>, <strong>UAE Centennial 2071</strong>, and MoIAT's <strong>"Make it in the Emirates"</strong> campaign. Emirate-specific strategies like <strong>Dubai Economic Agenda (D33)</strong> and <strong>Abu Dhabi's Ghadan 21</strong> further accelerate this push, creating significant demand for advanced technology solutions in robotics, AI, and 3D printing.</p>
+                            </div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2-2">2.2 Economic & Legal Landscape</button></h2>
+                            <div id="collapse2-2" class="accordion-collapse collapse" data-bs-parent="#marketAnalysisAccordion"><div class="accordion-body">
+                                <p>The UAE offers a highly favorable environment characterized by an open, diversified economy and pro-business legal frameworks. Key advantages include <strong>100% foreign ownership</strong> in most sectors, over 40 specialized <strong>Free Zones</strong> with 0% corporate tax on qualifying income, strong IP protection laws, and no personal income tax. This structure significantly de-risks market entry for international firms.</p>
+                            </div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2-3">2.3 R&D Ecosystem</button></h2>
+                            <div id="collapse2-3" class="accordion-collapse collapse" data-bs-parent="#marketAnalysisAccordion"><div class="accordion-body">
+                                <p>The R&D ecosystem is rapidly maturing, led by institutions like the <strong>Advanced Technology Research Council (ATRC)</strong> and its applied research pillar, the <strong>Technology Innovation Institute (TII)</strong>. Leading academic centers like <strong>Khalifa University</strong> (with its ADAM and KUCARS centers) and <strong>MBZUAI</strong> are hubs for deep-tech innovation, creating opportunities for collaboration in commercializing research.</p>
+                            </div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2-4">2.4 SME & Entrepreneurship Ecosystem</button></h2>
+                            <div id="collapse2-4" class="accordion-collapse collapse" data-bs-parent="#marketAnalysisAccordion"><div class="accordion-body">
+                                <p>The UAE boasts a vibrant startup ecosystem supported by extensive funding and robust infrastructure. Government funds like <strong>MBRIF</strong> and <strong>ADIO's Innovation Programme</strong>, alongside a thriving VC scene, provide capital. Innovation hubs like <strong>Hub71 (Abu Dhabi)</strong> and <strong>Dubai's Area 2071</strong>, plus numerous accelerators (DFA, Plug and Play), create a fertile ground for hardware startups in need of execution support.</p>
+                            </div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2-5">2.5 Global Innovation Benchmarking</button></h2>
+                            <div id="collapse2-5" class="accordion-collapse collapse" data-bs-parent="#marketAnalysisAccordion"><div class="accordion-body">
+                                <p>The Global Innovation Index (GII) 2024 highlights the UAE's core challenge and opportunity: it ranks high in "Innovation Inputs" (19th) like infrastructure and business sophistication, but lower in "Knowledge & Technology Outputs" (56th), including patents and industrial designs. This data validates the "Input-Output Gap," reinforcing the need for expert execution partners to help convert investment into tangible IP and products.</p>
+                                <div class="table-responsive mt-3">
+                                    <table class="table table-bordered table-sm custom-table">
+                                        <thead><tr><th>Country</th><th>GII Rank</th><th>Input Rank</th><th>Output Rank</th><th>R&D Spend (%)</th></tr></thead>
+                                        <tbody>
+                                            <tr><td><strong>UAE</strong></td><td>32</td><td>19</td><td>50</td><td>1.5%</td></tr>
+                                            <tr><td><strong>South Korea</strong></td><td>6</td><td>6</td><td>4</td><td>5.2%</td></tr>
+                                            <tr><td><strong>Switzerland</strong></td><td>1</td><td>2</td><td>1</td><td>3.3%</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div></div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Customer Segments Section -->
+                <section id="segments" class="content-section">
+                    <h2 class="mb-4">3. Customer Segmentation & Value Proposition</h2>
+                    <p class="lead text-muted">A targeted approach focusing on high-priority sectors and entity types where hardware innovation demand is most acute.</p>
+                    <div class="card">
+                         <div class="card-header"><h4 class="mb-0"><i class="bi bi-grid-3x3-gap-fill me-2"></i>3.1 Priority Industry Sectors</h4></div>
+                        <div class="card-body">
+                             <div class="table-responsive">
+                                <table class="table table-striped custom-table">
+                                    <thead><tr><th>Industry Sector</th><th>Hardware Innovation Demand</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>Manufacturing & Industry 4.0</td><td>IIoT sensors, custom robotics, predictive maintenance hardware.</td></tr>
+                                        <tr><td>Medical Devices & HealthTech</td><td>Diagnostic instruments, smart wearables, lab-grade equipment.</td></tr>
+                                        <tr><td>Renewable Energy & CleanTech</td><td>Solar optimization systems, battery storage, smart grid hardware.</td></tr>
+                                        <tr><td>Advanced AgriTech</td><td>Precision farming sensors, vertical farming systems, climate control.</td></tr>
+                                        <tr><td>Aerospace & Space Technology</td><td>Satellite components, ground station equipment, testing instruments.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header"><h4 class="mb-0"><i class="bi bi-buildings-fill me-2"></i>3.2 Segmentation by Entity Type</h4></div>
+                        <div class="card-body">
+                             <div class="table-responsive">
+                                <table class="table table-striped custom-table">
+                                     <thead><tr><th>Segment</th><th>Value Proposition</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>Government & SOEs</td><td>Execution engine for national innovation plans and capability building.</td></tr>
+                                        <tr><td>Research Institutions</td><td>De-risk IP commercialization and accelerate lab-to-market transition.</td></tr>
+                                        <tr><td>Startups & Scale-ups</td><td>Prevent technical failure and optimize production for market readiness.</td></tr>
+                                        <tr><td>Industrial Firms</td><td>Custom automation, efficiency tooling, and new product R&D.</td></tr>
+                                        <tr><td>Investors & VCs</td><td>Technical due diligence and execution assurance for deep-tech investments.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Go-to-Market (GTM) Strategy Section -->
+                <section id="gtm" class="content-section">
+                     <h2 class="mb-4">4. Go-to-Market (GTM) Strategy</h2>
+                     <p class="lead text-muted">A phased, partnership-centric approach designed to build credibility and momentum within the UAE's unique ecosystem.</p>
+                     
+                     <div class="card mb-4">
+                        <div class="card-header"><h4 class="mb-0">Strategic Pathways</h4></div>
+                        <div class="card-body">
+                            <p>There are two primary pathways for market entry:</p>
+                            <ol>
+                                <li><strong>Partnership with Existing Firms:</strong> Collaborate with established technology integrators or consultancies to leverage their local connections and client pipelines, acting as a specialized execution partner.</li>
+                                <li><strong>Establishing Direct Market Presence:</strong> Build a direct operational footprint, aided by local business development expertise to navigate regulations and cultivate relationships from the ground up.</li>
+                            </ol>
+                        </div>
+                    </div>
+                     
+                    <div class="card mb-4">
+                        <div class="card-header"><h4 class="mb-0"><i class="bi bi-calendar-check-fill me-2"></i>Phased Market Entry Plan (First 180 Days)</h4></div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item"><strong>Days 1-30 (Foundation):</strong> Conduct deep-dive market intelligence, identify key stakeholders, and establish a reporting framework with defined KPIs.</li>
+                                <li class="list-group-item"><strong>Days 31-90 (Engagement):</strong> Conduct a stakeholder roadshow, plan participation in key industry events, and qualify initial Proof-of-Concept (PoC) opportunities.</li>
+                                <li class="list-group-item"><strong>Days 90-180 (Execution):</strong> Submit PoC proposals, formalize strategic partnership agreements, and participate in industry events to build market presence.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Sales & Relationship Development Section -->
+                <section id="sales" class="content-section">
+                    <h2 class="mb-4">5. Sales & Relationship Development</h2>
+                    <p class="lead text-muted">A consultative model focused on diagnosing core execution challenges and building long-term, value-driven partnerships.</p>
+                    
+                    <div class="card mb-4">
+                        <div class="card-header"><h4 class="mb-0"><i class="bi-key-fill me-2"></i>Lead Qualification Framework</h4></div>
+                        <div class="card-body">
+                            <p>Priority is given to two lead types:</p>
+                            <ul>
+                                <li><strong>Active Seekers:</strong> Have a defined project, allocated budget, and clear timelines. They represent the highest priority for immediate conversion.</li>
+                                <li><strong>Problem-Aware:</strong> Recognize execution challenges but may lack a clear solution. The focus is on education and demonstrating capabilities to address their specific pain points.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-header"><h4 class="mb-0"><i class="bi bi-people-fill me-2"></i>Relationship Building Activities</h4></div>
+                        <div class="card-body">
+                             <p>Building trust is achieved through a multi-channel approach:</p>
+                             <ul>
+                                 <li><strong>Direct Outreach:</strong> Targeted engagement with decision-makers via LinkedIn and professional email.</li>
+                                 <li><strong>Ecosystem Integration:</strong> Proactive registration on vendor lists for government entities and active participation in accelerator demo days.</li>
+                                 <li><strong>Networking & Presence:</strong> Attending and presenting at key industry forums (e.g., GITEX, Arab Health) to build visibility and generate inbound leads.</li>
+                             </ul>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Monitoring & Growth Strategy Section -->
+                <section id="monitoring" class="content-section">
+                     <h2 class="mb-4">6. Monitoring & Growth Strategy</h2>
+                     <p class="lead text-muted">A dynamic approach to track performance and scale the engagement based on market traction and proven success.</p>
+                     
+                    <div class="card">
+                        <div class="card-header"><h4 class="mb-0"><i class="bi-graph-up-arrow me-2"></i>Key Performance Indicators (KPIs)</h4></div>
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <strong>Lead Generation & Pipeline:</strong>
+                                    <ul>
+                                        <li>Number of Qualified Leads</li>
+                                        <li>Partnership Agreements Signed</li>
+                                        <li>Conversion Rate (Lead to PoC)</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <strong>Business Development Outcomes:</strong>
+                                    <ul>
+                                        <li>PoC Projects Secured & Delivered</li>
+                                        <li>Total Revenue Pipeline</li>
+                                        <li>Market Presence (Events Attended)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- References Section -->
+                <section id="references" class="content-section">
+                    <h2 class="mb-4">References & Research Sources</h2>
+                     <div class="card">
+                        <div class="card-body">
+                             <div class="accordion" id="referencesAccordionSingle">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#referencesList">View Full List of Sources</button></h2>
+                                    <div id="referencesList" class="accordion-collapse collapse" data-bs-parent="#referencesAccordionSingle">
+                                        <div class="accordion-body">
+                                            <ul class="list-unstyled">
+                                                <li>Building the future: Advancing research and innovation capabilities across the GCC, PwC</li>
+                                                <li>Doing Business in the United Arab Emirates 2024, Baker McKenzie</li>
+                                                <li>Dubai Startup Guide 2024 Edition, Dubai Chamber</li>
+                                                <li>Empowering the GCC digital workforce, Strategy& (2017)</li>
+                                                <li>Empowering Today, Impacting Tomorrow: Impact Report 2023, Hub71</li>
+                                                <li>FinTech Startups' Success in the UAE, Journal of Open Innovation, Zarrouk et al. (2021)</li>
+                                                <li>Global Innovation Index 2024, WIPO</li>
+                                                <li>Incubation Programs in the MENA Region, El-Manhel Economy, Atik & Dehghani (2024)</li>
+                                                <li>Innovation in Abu Dhabi, IHS Markit</li>
+                                                <li>Innovation in small and medium enterprises in the UAE, MPRA Paper No. 64309, Schilirò (2015)</li>
+                                                <li>Khalifa University Research Institutes and Centers</li>
+                                                <li>Make it in the Emirates Campaign, MoIAT</li>
+                                                <li>Ministry of Industry & Advanced Technology Product Offtake Initiative</li>
+                                                <li>Social Media Toolkit: Operation 300 Billion, UAE Ministry of Industry & Advanced Technology</li>
+                                                <li>Technological Innovation in the UAE, Transnational Corporations Review, Al Hallami et al. (2013)</li>
+                                                <li>The Global Startup Ecosystem Report 2025, Startup Genome</li>
+                                                <li>The U.A.E.'s Startup Ecosystem and Opportunities for U.S. Investors, U.S.-U.A.E. Business Council (2017)</li>
+                                                <li>UAE Competitiveness Trends – Overall, FCSC</li>
+                                                <li>UAE National Strategy for Artificial Intelligence 2031</li>
+                                                <li>UAE Startup Toolkit, Expo 2020 Dubai</li>
+                                                <li>UAE tech report 2024, KPMG</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer text-center">
+        <div class="container">
+            <h5 class="text-white">Thoth Insights</h5>
+            <p class="mb-3">Connecting Global Ambition with Local Intelligence.</p>
+            <div>
+                <a href="index.html" class="mx-2">Home</a> | 
+                <a href="index.html#casestudies" class="mx-2">Back to Case Studies</a>
+            </div>
+            <p class="mt-3">© 2025 Thoth Insights. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Activate scrollspy
+        const scrollSpy = new bootstrap.ScrollSpy(document.body, {
+            target: '#sidebar'
+        });
+    </script>
+</body>
+</html>
